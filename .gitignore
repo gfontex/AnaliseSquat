@@ -1,0 +1,5 @@
+venv_mediapipe/
+__pycache__/
+*.h5
+*.keras
+dados/
